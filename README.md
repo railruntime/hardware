@@ -6,6 +6,8 @@ Own experimental schematics, boards, bills of materials, enclosures and measurem
 
 Start with the [two-board USB prototype](prototype/README.md). It includes the exact candidate boards, cable selection, a read-only [image check](prototype/check_images.py) and a [blank bench record](prototype/TRIAL.md). Firmware builds and console reports cannot establish physical compatibility.
 
+Try the [full-size handheld paper model](handheld/README.md) before selecting panel parts. Compare left and right Stop placement on the same shell.
+
 The [power distribution proposal](POWER_ARCHITECTURE.md) separates traction, accessories, control logic and the USB experiment. No rail or motor circuit is ready to build.
 
 [Component roadmap](ROADMAP.md) · [System proposal](https://github.com/railruntime/architecture/blob/main/SYSTEM_CONTEXT.md) · [Contributing](https://github.com/railruntime/.github/blob/main/CONTRIBUTING.md)

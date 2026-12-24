@@ -5,6 +5,8 @@
 - [x] Propose a [C3 decoder and S3 handheld pair](prototype/README.md) with separate serial consoles.
 - [x] Cross-compile the four diagnostic profiles and [compare the generated image pairs](prototype/BUILD.md).
 - [x] Separate the [power domains](POWER_ARCHITECTURE.md) and record open design decisions.
+- [x] Draft a [foldable handheld fit model](handheld/README.md) with two Stop positions and display overlays.
+- [ ] Compare grip, screen visibility and cable pull with both hands. Record misses and unintended touches before choosing panel hardware.
 - [ ] Record the actual board and module markings. Run the [isolated-board trial](prototype/TRIAL.md) and retain redacted observations. Keep motor and rail circuits disconnected.
 
 ## Next — Gather physical evidence
